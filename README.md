@@ -3,7 +3,7 @@
 
 
 ```bash
-brew install unyt-org/datex-cli/datex
+brew install unyt-org/datex-native/datex
 ```
 
 ---
